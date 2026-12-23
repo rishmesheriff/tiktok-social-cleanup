@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Social Cleanup"
+  short_description: "Review and clean TikTok comments, content and likes"
+  default_prompt: "Use $tiktok-social-cleanup to review my TikTok history and show me the findings first."
